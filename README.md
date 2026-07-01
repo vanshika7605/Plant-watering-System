@@ -92,3 +92,6 @@ if (moisturePercent < MOISTURE_LOW) {
 ## 📄 License
 
 This project is open-source under the [MIT License](LICENSE).
+=======
+# Plant-watering-System
+🌱 “An Arduino-based automatic plant watering system using a soil moisture sensor and water pump.”
